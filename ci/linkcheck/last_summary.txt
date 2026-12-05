@@ -1,9 +1,9 @@
-linkcheck rotation 2026-12-05T10:55:09Z
+linkcheck rotation 2026-12-05T20:41:37Z
 map rows: 11356  (gone 0, non-http 9, never-checked & inactive 0)
 active set: 3024  (watchlist 0, facet-standing 3024, view-active 0)
 decayed out this run: 0
 probed this run: 1200 of 1200 selected
-verdicts: DEAD 220, LISTED 267, LIVE 622, UNKNOWN 91
+verdicts: DEAD 179, LISTED 269, LIVE 662, UNKNOWN 90
 rows updated: 1200
-oldest active verdict age: 49d0h (since 2026-10-17T10:41:00Z)
-elapsed: 252s
+oldest active verdict age: 49d10h (since 2026-10-17T10:41:00Z)
+elapsed: 234s
